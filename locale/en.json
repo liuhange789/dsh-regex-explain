@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Regex Explain",
+    "description": "Explain any regex token by token, test it in a timeout-guarded child process, and build one from examples. No config, no API key, fully offline."
+  }
+}

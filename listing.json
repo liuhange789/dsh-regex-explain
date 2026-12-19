@@ -1,0 +1,19 @@
+{
+  "name": "dsh-regex-explain",
+  "displayName": { "en": "Regex Explain", "zh": "正则解释器" },
+  "tagline": {
+    "en": "Explain any regex token by token, test it safely, build one from examples.",
+    "zh": "逐段解释正则、带超时安全测试、从样例构造正则"
+  },
+  "description": {
+    "en": "Explain any regex token by token, test it inside a child process with a 400ms timeout so catastrophic backtracking cannot freeze the session, and build a regex from positive/negative examples with verification. Flags ReDoS risk, capture groups and common pitfalls. No config, no API key.",
+    "zh": "逐段解释正则：每个 token 的含义、捕获组、常见坑和 ReDoS 风险；在带 400ms 超时的子进程里跑样例、演示替换；从正反例构造正则并逐例核验。零配置、零密钥。"
+  },
+  "tags": ["dsh", "regex", "regular-expression", "redos", "developer-tools"],
+  "tools": ["regex_explain", "regex_test", "regex_build"],
+  "commands": ["regex"],
+  "install": "dsh plugin --profile web add dsh-regex-explain",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

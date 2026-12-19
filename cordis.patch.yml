@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-regex-explain
+      name: "dsh-regex-explain"
