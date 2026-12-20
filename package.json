@@ -1,8 +1,8 @@
 {
   "name": "dsh-regex-explain",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Explain any regex token by token, test it in a timeout-guarded child process, and build one from examples. No config, no API key, fully offline.",
-  "keywords": ["dsh", "dsh-plugin", "regex", "regular-expression", "explain", "redos", "developer-tools"],
+  "keywords": ["dsh", "dsh-plugin", "regex", "regular-expression", "explain", "redos", "developer-tools","正则","正则解释","正则测试"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
